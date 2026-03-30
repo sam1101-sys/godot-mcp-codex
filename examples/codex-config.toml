@@ -1,0 +1,9 @@
+[mcp_servers.godot]
+command = "python3"
+args = ["/absolute/path/to/godot-mcp/server/godot_mcp_server.py"]
+
+[mcp_servers.godot.env]
+GODOT_MCP_HOST = "127.0.0.1"
+GODOT_MCP_PORT = "6505"
+GODOT_BINARY = "/absolute/path/to/Godot_v4.6.1-stable_linux.x86_64"
+GODOT_PROJECT_PATH = "/absolute/path/to/your-godot-project"
